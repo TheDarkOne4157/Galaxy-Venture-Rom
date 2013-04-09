@@ -25,8 +25,14 @@ The after syncing the entire CyanogenMod source tree and the Venturi files, type
 ```bash
 . build/envsetup.sh
 ```
+then type:
+
+```bash
+. vendor/cm/get-prebuilts 
+```
 
 and then the build command is:
+
 ```bash
 brunch venturi_usa
 ```
