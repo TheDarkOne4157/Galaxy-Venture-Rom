@@ -94,8 +94,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
 	power.s5pc110 \
 	hwcomposer.s5pc110 \
-	camera.aries \
-	audio.primary.aries \
+	camera.s5pc110 \
+	audio.primary.s5pc110 \
 	audio.a2dp.default \
 	audio.usb.default \
 	libs3cjpeg
@@ -189,3 +189,5 @@ PRODUCT_COPY_FILES += \
 	device/samsung/venturi_usa/movefiles.sh:movefiles.sh
 
 $(call inherit-product-if-exists, hardware/broadcom/wlan/bcmdhd/firmware/bcm4329/device-bcm.mk)
+
+PRODUCT_CHARACTERISTICS := tablet
